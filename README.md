@@ -26,16 +26,16 @@ DATASET
 -------
 The dataset consists of five CSV files:
 
-- Employee.csv            1,470 rows, 25 columns
+- Employee.csv:           1,470 rows, 25 columns
                           One row per employee: demographics, job,
                           compensation, hire date, attrition, tenure
-- PerformanceRating.csv   6,709 rows, 11 columns
+- PerformanceRating.csv:  6,709 rows, 11 columns
                           One row per performance review: satisfaction
                           scores, training, work-life balance, self and
                           manager ratings
-- EducationLevel.csv      5 rows  - education code and label
-- RatingLevel.csv         5 rows  - rating code and label
-- SatisfiedLevel.csv      5 rows  - satisfaction code and label
+- EducationLevel.csv:     5 rows  - education code and label
+- RatingLevel.csv:        5 rows  - rating code and label
+- SatisfiedLevel.csv:     5 rows  - satisfaction code and label
 
 Key facts:
 - Hire dates: 2012 to 2022. Review dates: 2013 to 2022.
@@ -50,15 +50,15 @@ DATA MODEL
 ----------
 Dimensional model with three fact tables and several dimensions:
 
-- Fact_PerformanceRating     performance and satisfaction observations
-- Fact_Employee              employee master data
-- Fact_EmployeeSatisfaction  an intermediary table that links each review to its satisfaction
+- Fact_PerformanceRating:    performance and satisfaction observations
+- Fact_Employee:             employee master data
+- Fact_EmployeeSatisfaction: an intermediary table that links each review to its satisfaction
                              scores (one row per satisfaction type)
-- Dim_HireDate               hire-date calendar
-- Dim_ReviewDate             review-date calendar
-- Dim_EducationLevel         education code and label lookup
-- Dim_RatingLevel            rating code and label lookup
-- Dim_SatisfiedLevel         satisfaction code and label lookup
+- Dim_HireDate:              hire-date calendar
+- Dim_ReviewDate:            review-date calendar
+- Dim_EducationLevel:        education code and label lookup
+- Dim_RatingLevel:           rating code and label lookup
+- Dim_SatisfiedLevel:        satisfaction code and label lookup
   
 The ERD is available in the repo
 
@@ -75,8 +75,8 @@ TOOLS
 
 TEAM Members
 ----
-Hazem       - Project lead, data cleaning
-Eyad        - Data analysis (EDA)
-Ahmed       - Business question answering (SQL), Data Modeling
-Rehab       - Data visualization (Tableau dashboard)
-Omnia       - Data modeling
+- Hazem       - Project lead, data cleaning
+- Eyad        - Data analysis (EDA)
+- Ahmed       - Business question answering (SQL), Data Modeling
+- Rehab       - Data visualization (Tableau dashboard)
+- Omnia       - Data modeling
